@@ -1,10 +1,21 @@
 # 电子蜘蛛 · 桌面宠物
 
-一只跑在白色网格地上的**脉冲神经网络（SNN）捕鸟蛛桌面宠物**：8 条单关节腿，脚踩地推动身体前进，行为由规则老师示范 + 行为克隆训练出来，并带有一层轻量在线可塑（在 PC 版）。
+**一只跑在白色网格地上的脉冲神经网络（SNN）捕鸟蛛桌面宠物：8 条单关节腿、摸它会逃、饿了会自己抓虫、能在树莓派 3B 上运行。**
+
+<p align="center">
+  <img src="viz/pet_demo.gif" width="720" alt="电子蜘蛛演示 GIF">
+</p>
+
+<p align="center">
+  <img src="viz/pet_zoom.gif" width="360" alt="捕猎特写">
+  <img src="viz/netviz_check.png" width="360" alt="神经可视化">
+</p>
+
+> An SNN-powered tarantula desktop pet: 8 single-joint legs, built with behavior cloning + online plasticity, and a pure-NumPy runtime that runs on Raspberry Pi 3B.
 
 ![待机](viz/pet_idle.png)
 
-动态演示：[`viz/pet_demo.gif`](viz/pet_demo.gif) · [`viz/pet_zoom.gif`](viz/pet_zoom.gif)
+动态演示文件：[`viz/pet_demo.gif`](viz/pet_demo.gif) · [`viz/pet_zoom.gif`](viz/pet_zoom.gif)
 
 ---
 
@@ -120,3 +131,9 @@ python3 view_pet.py --pi
 - 神经可视化面板在树莓派 3B 上是性能瓶颈（打开约 14 fps，关闭约 30 fps）
 - 树莓派需要带触摸屏的桌面环境；无显示时会提示并退出
 - 行为克隆+在线可塑不能自动产出全新技能；大幅改进仍依赖重新生成示教数据并训练
+
+---
+
+## 许可证
+
+[MIT License](LICENSE)
