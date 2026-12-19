@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+*.log
+*.tmp
+
+# 临时补丁 / 调试脚本（不入库）
+_patch_*.py
+_pi_*.py
+_*.py
+
+# 训练与训练过程中的旧检查点（只保留主模型）
+checkpoints/pet_intent_before*.pth
+checkpoints/pet_intent_sat*.pth
+checkpoints/pet_intent_old.pth
+checkpoints/pet_intent_prev.pth
+checkpoints/pet_intent_a_bing.pth
+checkpoints/pet_intent_pre1218.pth
+checkpoints/pet_intent_long.pth
+checkpoints/pet_pilot*.pth
+checkpoints/pet_pilot_seq_scale.npy
+checkpoints/_tmp_cfg.pth
+checkpoints/_test_online.pth
+checkpoints/pet_intent_online*.pth
+checkpoints/*.tmp
+
+# 数据（只保留当前主数据集）
+data/bc_*.npz
+data/*.npy
+
+# 中间产物
+viz/frames/
+viz/vid/
+viz/_*.png
+viz/gif_sheet.png
+viz/gif_check.png
+viz/zoom_check*.png
+viz/contact_sheet.png
+viz/user_frames.png
